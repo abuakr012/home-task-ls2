@@ -143,11 +143,11 @@ body{
   position: relative;
   width: 100%;
   max-width: 1719px;
-  margin: 0 auto;
 }
 .blok6 img {
+  padding: 0;
   display: block;
-  width: 100%;
+  width: 1230px;
   height: auto;
 }
 .z {
