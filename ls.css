@@ -5,6 +5,7 @@
     box-sizing: border-box;
 }
 body{
+    background-image: url(./Background.png);
     max-width: 1200px;
     margin: auto;
 }
